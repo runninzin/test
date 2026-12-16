@@ -1,9 +1,9 @@
 {
-  "init_time": "2026-12-15T18:00:00Z",
-  "init_time_jst": "2026-12-16 03:00 JST 初期値",
-  "generated_at": "2026-12-16T03:41:56Z",
-  "next_cycle": "2026-12-16T00:00:00Z",
-  "next_update_expected": "2026-12-16T07:00:00Z",
+  "init_time": "2026-12-16T00:00:00Z",
+  "init_time_jst": "2026-12-16 09:00 JST 初期値",
+  "generated_at": "2026-12-16T09:11:27Z",
+  "next_cycle": "2026-12-16T06:00:00Z",
+  "next_update_expected": "2026-12-16T13:00:00Z",
   "source": "ECMWF IFS open data (CC BY 4.0)",
   "figures": [
     {
